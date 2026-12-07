@@ -288,7 +288,7 @@ ALTER TABLE customers ADD email TEXT;
 <img width="685" height="822" alt="image" src="https://github.com/user-attachments/assets/9265ed35-f0ed-4631-bf72-da2ef46c5a86" />
 
 ## SCREENSHOT OF MODULE 1 COMPLETION
-<img width="545" height="177" alt="image" src="https://github.com/user-attachments/assets/ede8faba-6968-485d-830c-2850ba06dc0e" />
+<img width="647" height="196" alt="image" src="https://github.com/user-attachments/assets/a96e33e2-657d-4e4e-8728-7534e1ece362" />
 
 ## RESULT
 Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
